@@ -1,0 +1,10 @@
+{
+  "name": "ble-advertiser",
+  "version": "0.1.0",
+  "description": "Lille lokalt modul der får telefonen til at udsende et Bluetooth-signal med spillerens id.",
+  "main": "index.ts",
+  "license": "MIT",
+  "author": "assassin",
+  "homepage": "https://github.com/tropicalbikes/assassin",
+  "private": true
+}

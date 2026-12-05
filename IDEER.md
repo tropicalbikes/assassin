@@ -102,6 +102,12 @@ Mulig forbedring senere: **Ultra Wideband** på nyere telefoner kan måle præci
 - **Aldersverifikation:** ekstern udbyder (Veriff/Onfido/Signicat).
 - **Begrænsning:** Bluetooth i baggrunden er begrænset, især på iPhone. Advarslen inden for 10 m må derfor bygge på GPS via serveren, mens Bluetooth bruges, når appen er åben ved drab.
 
+## Plan
+
+1. **Teknisk test** (i gang): `testapp/` tester, om Bluetooth-afstand og ansigtsgenkendelse virker i praksis. Samtidig: kort tjek med jurist og app-butikkernes regler.
+2. **Prototype til venner:** ring/target-jagt i private spil med en kode. Svaret vi får: er det sjovt?
+3. **Den rigtige version:** åben verden, ID-verifikation, sikkerhed og automatisk oprettelse af spil.
+
 ## Åbne spørgsmål
 
 - [ ] Hvor mange sekunder skal fingeren holdes nede ved et drab?

@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Assassin Test",
+    "slug": "assassin-test",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "dk.tropicalbikes.assassintest",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "Appen bruger Bluetooth til at måle afstanden til andre spillere.",
+        "NSBluetoothPeripheralUsageDescription": "Appen bruger Bluetooth til at vise sig for andre spillere.",
+        "NSCameraUsageDescription": "Appen bruger kameraet til at genkende ansigter.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "dk.tropicalbikes.assassintest",
+      "adaptiveIcon": {
+        "backgroundColor": "#111111",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.BLUETOOTH_ADVERTISE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.VIBRATE"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Appen bruger kameraet til at genkende ansigter.",
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-build-properties",
+        {
+          "ios": { "deploymentTarget": "16.4" }
+        }
+      ],
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "neverForLocation": false,
+          "bluetoothAlwaysPermission": "Appen bruger Bluetooth til at måle afstanden til andre spillere."
+        }
+      ],
+      "react-native-fast-tflite"
+    ]
+  }
+}

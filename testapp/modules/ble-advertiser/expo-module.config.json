@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["BleAdvertiserModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.bleadvertiser.BleAdvertiserModule"]
+  }
+}
